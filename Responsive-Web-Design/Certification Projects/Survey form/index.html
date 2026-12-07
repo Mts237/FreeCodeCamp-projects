@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Survey form to tell about your experience.</p>
+    <form id="survey-form">
+      <label id="name-label">Name:</label>
+      <input required id="name" type="text" placeholder="e.g. Jonathan" value="name"/>
+      
+      <label id="email-label">Email:</label>
+      <input required id="email" type="email" placeholder="e.g. yourname@gmail.com" value="email"/>
+      
+     <label id="number-label">Number:</label>
+     <input id="number" type="number" min="2" max="120" placeholder="10" value="number"/>
+
+      <select id="dropdown">
+        <option>Good</option>
+        <option>Bad</option>
+
+      <p>How was your experience?</p>
+
+      <input type="radio" value="good" id="button-good" name="experience"/>
+      <label for="button-good">Good</label>
+
+      <input type="radio" value="bad" id="button-bad" name="experience"/>
+      <label for="button-bad">Bad</label>
+
+      <input type="checkbox" value="no">
+      <input type="checkbox" value="yes">
+
+      <textarea placeholder="your description of the experince">It was cool because...</textarea>
+      <button id="submit">
+
+    </form>
+  </body>
+</html>
